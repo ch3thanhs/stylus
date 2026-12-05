@@ -118,6 +118,11 @@ public final class CustomFontPatch {
     }
 
     private static int aliasWeight(String alias) {
+        // Strip the style suffix so combined faces such as "system-bold-italic"
+        // still expose their weight.
+        if (alias.endsWith("-italic")) {
+            alias = alias.substring(0, alias.length() - "-italic".length());
+        }
         // "-demi-bold" must be checked before the generic "-bold" suffix.
         if (alias.endsWith("-demi-bold") || alias.endsWith("-semibold")) {
             return 600;
