@@ -1,3 +1,9 @@
+## [1.13.0-dev.2](https://github.com/ch3thanhs/stylus/compare/v1.13.0-dev.1...v1.13.0-dev.2) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* **ChatGPT:** Render combined bold and italic text with custom fonts ([3aff1a2](https://github.com/ch3thanhs/stylus/commit/3aff1a235ffba5b9f56e51feb1784b1a083b658f))
+
 ## [1.13.0-dev.1](https://github.com/ch3thanhs/stylus/compare/v1.12.3...v1.13.0-dev.1) (2026-12-05)
 
 ### ✨ New Features
