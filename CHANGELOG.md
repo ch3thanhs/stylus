@@ -1,3 +1,9 @@
+## [1.14.0-dev.2](https://github.com/ch3thanhs/stylus/compare/v1.14.0-dev.1...v1.14.0-dev.2) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* **VLC:** Show the file picker for `Custom subtitle font` ([a113b34](https://github.com/ch3thanhs/stylus/commit/a113b34caa33d3e256ebfe8afb0378f808f6bcd9))
+
 ## [1.14.0-dev.1](https://github.com/ch3thanhs/stylus/compare/v1.13.3...v1.14.0-dev.1) (2026-12-25)
 
 ### ✨ New Features

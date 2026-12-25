@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.14.0-dev.1",
+  "version": "1.14.0-dev.2",
   "patches": [
     {
       "name": "Custom font",
@@ -342,7 +342,7 @@
         {
           "key": "customFontFile",
           "title": "Subtitle font",
-          "description": "Choose a TTF or OTF file for text subtitles.",
+          "description": "The file path to your subtitle font. Tap the file picker and select it. The font must be in TTF or OTF format.",
           "required": true,
           "type": "kotlin.String",
           "default": null,
