@@ -19,7 +19,8 @@ private val customFontFileOption = stringOption(
     key = "customFontFile",
     default = null,
     title = "Subtitle font",
-    description = "Choose a TTF or OTF file for text subtitles.",
+    description = "The file path to your subtitle font. Tap the file picker and select it. " +
+        "The font must be in TTF or OTF format.",
     required = true,
 )
 
