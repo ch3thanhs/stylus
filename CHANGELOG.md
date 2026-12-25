@@ -1,3 +1,10 @@
+## [1.14.0-dev.1](https://github.com/ch3thanhs/stylus/compare/v1.13.3...v1.14.0-dev.1) (2026-12-25)
+
+### ✨ New Features
+
+* **VLC:** Add `Custom subtitle font` patch ([9a1885e](https://github.com/ch3thanhs/stylus/commit/9a1885e59639e77eeb7551d1f3b49095a8fc0263))
+* **VLC:** Add `Decouple subtitle scaling` patch ([57ba8f7](https://github.com/ch3thanhs/stylus/commit/57ba8f760dfb657ead69d7c6a5f6f95aadce9f25))
+
 ## [1.13.3](https://github.com/ch3thanhs/stylus/compare/v1.13.2...v1.13.3) (2026-12-21)
 
 ### 🚀 Updated App Support
