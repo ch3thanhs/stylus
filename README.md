@@ -39,6 +39,10 @@ you can follow the [Morphe documentation](https://github.com/MorpheApp/morphe-do
 > **Experimental & AI-Assisted**\
 > These patches were created with AI assistance and have only been tested on my personal device. Please review the source code carefully and use them at your own risk.
 
+## Acknowledgments
+
+Thanks to [kanggu12](https://github.com/kanggu12) for creating [arm32on64](https://github.com/kanggu12/arm32on64), which lets Rampage Road run on 64-bit-only ARM phones.
+
 ## License
 
 Stylus is licensed under the [GNU General Public License v3.0](LICENSE)
