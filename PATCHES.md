@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.15.0** (`main`) · **24 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.16.0-dev.1** (`dev`) · **24 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
@@ -61,9 +61,9 @@
 | **Enable back gestures** | Swipe back to close menus or pause a round. Swipe again to return to the main menu. From there, swiping back asks if you want to exit. |
 | **Free cash packs** | Makes all five cash packs free. Vehicle and upgrade prices stay the same. |
 | **Keep screen awake** | Keeps the screen on while the game is open. |
-| **Remove 32-bit app warning** | Hides the 32-bit warning on ARM devices that support both 32-bit and 64-bit apps. |
 | **Remove outdated app warning** | Hides the warning that the game was made for an older version of Android. |
 | **Remove storage permission prompt** | Stops the game from asking for storage access on Android 4.4 and newer. |
+| **Run on 64-bit-only ARM devices** | Runs the game through arm32on64 on ARM64-only phones and hides the 32-bit warning on dual-ABI phones. Requires Android 7 or newer. Translation may reduce performance. |
 | **Use black side bars** | Makes the bars on both sides of the game pure black on wide screens. |
 
 ---
