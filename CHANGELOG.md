@@ -1,3 +1,22 @@
+## [1.15.0](https://github.com/ch3thanhs/stylus/compare/v1.14.1...v1.15.0) (2027-01-02)
+
+### ✨ New Features
+
+* **Rampage Road:** Add `Custom background music` patch ([de6750a](https://github.com/ch3thanhs/stylus/commit/de6750ac50152bf13eea64f3f3f10f23229406ea))
+* **Rampage Road:** Add `Disable Google Play Games` patch ([db02160](https://github.com/ch3thanhs/stylus/commit/db0216021eaf90ad149f1ef5b18f22446e540e90))
+* **Rampage Road:** Add `Disable internet access` patch ([aca8d88](https://github.com/ch3thanhs/stylus/commit/aca8d882cfd765ec1433797798448f5c71981f2c))
+* **Rampage Road:** Add `Enable back gestures` patch ([5933420](https://github.com/ch3thanhs/stylus/commit/5933420ca33b97f56cba0395787198ef11b74d0e))
+* **Rampage Road:** Add `Free cash packs` patch ([751b603](https://github.com/ch3thanhs/stylus/commit/751b6038494a82b876f31250639a61aa9627eca2))
+* **Rampage Road:** Add `Keep screen awake` patch ([ebded89](https://github.com/ch3thanhs/stylus/commit/ebded8997ef3a0f9f8674402762d7c56b25cd280))
+* **Rampage Road:** Add `Remove 32-bit app warning` patch ([a7a6343](https://github.com/ch3thanhs/stylus/commit/a7a6343a7c27bca37e82ac082864fdec80beb155))
+* **Rampage Road:** Add `Remove outdated app warning` patch ([efe882b](https://github.com/ch3thanhs/stylus/commit/efe882bcd4c0cdd42440b3f316038c7424f614fc))
+* **Rampage Road:** Add `Remove storage permission prompt` patch ([43da4df](https://github.com/ch3thanhs/stylus/commit/43da4dfaefffcbacaeebc7f38d30e83a9c0e01e8))
+* **Rampage Road:** Add `Use black side bars` patch ([aad5dd7](https://github.com/ch3thanhs/stylus/commit/aad5dd7d38693a27fc5f73e169baea4f65674ef1))
+
+### 🚀 Updated App Support
+
+* **ChatGPT:** Update app support to 1.2026.363 ([b427f19](https://github.com/ch3thanhs/stylus/commit/b427f19aed1b45042f24e5e2135230c42947e8ea))
+
 ## [1.15.0-dev.1](https://github.com/ch3thanhs/stylus/compare/v1.14.1...v1.15.0-dev.1) (2027-01-02)
 
 ### ✨ New Features
