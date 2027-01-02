@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  A collection of font-related <a href="https://morphe.software">Morphe</a> patches to improve readability/accessibility.
+  A collection of <a href="https://morphe.software">Morphe</a> patches to customize and improve Android apps.
 </p>
 
 ## 🩹 Patches list
