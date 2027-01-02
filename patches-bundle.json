@@ -1,8 +1,8 @@
 {
-  "created_at": "2027-01-02T18:27:39",
-  "description": "## [1.16.0-dev.1](https://github.com/ch3thanhs/stylus/compare/v1.15.0...v1.16.0-dev.1) (2027-01-02)\n\n### ✨ New Features\n\n* **Rampage Road:** Add `Run on 64-bit-only ARM devices` patch ([c14e183](https://github.com/ch3thanhs/stylus/commit/c14e183d9c7a71e3f39aabbed30fe21247afbe83))",
-  "download_url": "https://github.com/ch3thanhs/stylus/releases/download/v1.16.0-dev.1/patches-1.16.0-dev.1.mpp",
+  "created_at": "2027-01-02T18:50:09",
+  "description": "## [1.16.0](https://github.com/ch3thanhs/stylus/compare/v1.15.0...v1.16.0) (2027-01-02)\n\n### ✨ New Features\n\n* **Rampage Road:** Add `Run on 64-bit-only ARM devices` patch ([c14e183](https://github.com/ch3thanhs/stylus/commit/c14e183d9c7a71e3f39aabbed30fe21247afbe83))",
+  "download_url": "https://github.com/ch3thanhs/stylus/releases/download/v1.16.0/patches-1.16.0.mpp",
   "signature_download_url": "",
-  "version": "1.16.0-dev.1",
+  "version": "1.16.0",
   "public_key": "cWGf3WaVbkfbXxmHi+zYBAhD/stTunPUMpe/xsR7TdM="
 }
