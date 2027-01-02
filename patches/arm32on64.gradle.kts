@@ -14,6 +14,7 @@ val offline = gradle.startParameter.isOffline
 
 tasks.register("bundleArm32on64") {
     inputs.file(slices)
+    inputs.property("version", versionTag)
     inputs.property("sha256", checksum)
     outputs.dir(output)
 
@@ -35,6 +36,7 @@ tasks.register("bundleArm32on64") {
         }
         val dir = output.get().dir("rampageroad/arm32on64").asFile
         dir.mkdirs()
+        dir.resolve("version.txt").writeText(versionTag)
         ZipFile(apk).use { zip ->
             fun read(path: String) = zip.getInputStream(zip.getEntry(path)).use { it.readBytes() }
             val library = read("lib/arm64-v8a/libarm32on64.so")

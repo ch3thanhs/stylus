@@ -1,0 +1,81 @@
+name: Update arm32on64
+
+on:
+  schedule:
+    - cron: "37 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-arm32on64
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: dev
+          persist-credentials: false
+
+      - name: Check latest stable release and regenerate runtime offsets
+        id: runtime
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 .github/scripts/update_arm32on64.py
+          if git diff --quiet -- patches/arm32on64.gradle.kts patches/arm32on64.txt; then
+            exit 0
+          fi
+          version=$(sed -n 's/^val versionTag = "\([0-9.]*\)"$/\1/p' patches/arm32on64.gradle.kts)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Java
+        if: steps.runtime.outputs.version
+        uses: actions/setup-java@v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Build the Android patch bundle
+        if: steps.runtime.outputs.version
+        run: bash ./gradlew :patches:buildAndroid --no-daemon
+
+      - name: Open update PR against dev
+        if: steps.runtime.outputs.version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.runtime.outputs.version }}
+        run: |
+          branch="chore/arm32on64-v$VERSION"
+          existing=$(gh pr list --base dev --head "$branch" --state all --json url --jq '.[0].url // empty')
+          if [ -n "$existing" ]; then
+            echo "Already proposed in $existing"
+            exit 0
+          fi
+
+          title="chore(deps): update arm32on64 to v$VERSION"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- patches/arm32on64.gradle.kts patches/arm32on64.txt
+          git diff --cached --check
+          gh auth setup-git
+          # A previous run may have pushed the branch before PR creation failed.
+          if git ls-remote --heads origin "refs/heads/$branch" | grep -q .; then
+            git fetch origin "$branch"
+            git diff --cached --exit-code FETCH_HEAD -- patches/arm32on64.gradle.kts patches/arm32on64.txt
+          else
+            git commit -m "$title"
+            git push origin "HEAD:refs/heads/$branch"
+          fi
+          gh pr create --base dev --head "$branch" --title "$title" --body-file - <<EOF
+          Updates the bundled [arm32on64 runtime](https://github.com/kanggu12/arm32on64/releases/tag/v$VERSION) and regenerates the extraction offsets.
+
+          Verified the upstream APK digest, runtime files, notices and bootstrap DEX. The Android patch bundle built successfully.
+
+          Before merging, review upstream license and packaging changes and test Rampage Road on both ARM64-only and dual-ABI phones.
+          EOF
