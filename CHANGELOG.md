@@ -1,3 +1,9 @@
+## [1.16.0](https://github.com/ch3thanhs/stylus/compare/v1.15.0...v1.16.0) (2027-01-02)
+
+### ✨ New Features
+
+* **Rampage Road:** Add `Run on 64-bit-only ARM devices` patch ([c14e183](https://github.com/ch3thanhs/stylus/commit/c14e183d9c7a71e3f39aabbed30fe21247afbe83))
+
 ## [1.16.0-dev.1](https://github.com/ch3thanhs/stylus/compare/v1.15.0...v1.16.0-dev.1) (2027-01-02)
 
 ### ✨ New Features
