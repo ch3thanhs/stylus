@@ -4,6 +4,8 @@ import com.android.tools.r8.D8Command
 import com.android.tools.r8.OutputMode
 import com.android.tools.r8.utils.ArchiveResourceProvider
 import ru.vyarus.gradle.plugin.animalsniffer.AnimalSniffer
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
 
 plugins {
     alias(libs.plugins.animalsniffer)
@@ -36,6 +38,48 @@ dependencies {
 animalsniffer {
     // Check the assembled bundle, which also includes bundled dependencies.
     sourceSets = emptyList()
+}
+
+// Android 14 checks for a secondary ABI. Unity runs in the 32-bit process and
+// never loads this marker. Emit an ELF64 header and one read-only segment
+// covering the headers themselves, with no code, entry point or dependencies.
+val generateMarker = tasks.register("generateRampageRoadMarker") {
+    val resources = layout.buildDirectory.dir("generated/rampageroad-resources").get()
+    val marker = resources.file("rampageroad/lib/arm64-v8a/libstylus_marker.so").asFile
+    outputs.dir(resources)
+
+    doLast {
+        val headerSize = 64
+        val programHeaderSize = 56
+        val size = headerSize + programHeaderSize
+        val elf = ByteBuffer.allocate(size).order(ByteOrder.LITTLE_ENDIAN).apply {
+            put(0x7f).put("ELF".toByteArray(Charsets.US_ASCII))
+            put(2).put(1).put(1) // ELF64, little-endian, current version
+            position(16)
+            putShort(3) // ET_DYN
+            putShort(183) // EM_AARCH64
+            putInt(1) // EV_CURRENT
+            putLong(32, headerSize.toLong()) // e_phoff
+            position(52)
+            putShort(headerSize.toShort())
+            putShort(programHeaderSize.toShort())
+            putShort(1) // One program header, no section table.
+
+            position(headerSize)
+            putInt(1) // PT_LOAD
+            putInt(4) // PF_R
+            position(headerSize + 32) // File offset and addresses are zero.
+            putLong(size.toLong()) // p_filesz
+            putLong(size.toLong()) // p_memsz
+            putLong(16384) // p_align
+        }
+        marker.parentFile.mkdirs()
+        marker.writeBytes(elf.array())
+    }
+}
+
+sourceSets.main {
+    resources.srcDir(generateMarker)
 }
 
 tasks {
