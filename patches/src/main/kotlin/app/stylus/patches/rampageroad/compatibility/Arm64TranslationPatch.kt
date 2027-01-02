@@ -26,6 +26,7 @@ val arm64TranslationRampageRoadPatch = patch(
     extendWith("$RUNTIME/bootstrap.dex")
 
     execute {
+        val version = runtimeFile("version.txt").bufferedReader().use { it.readText().trim() }
         resourceXml("AndroidManifest.xml").use { manifest ->
             val sdk = manifest.root.children("uses-sdk").single()
             sdk.setAttribute("android:minSdkVersion", "24")
@@ -36,7 +37,7 @@ val arm64TranslationRampageRoadPatch = patch(
             app.setAttribute("android:extractNativeLibs", "true")
             app.appendChild("meta-data") {
                 setAttribute("android:name", "arm32on64.version")
-                setAttribute("android:value", "0.9.1")
+                setAttribute("android:value", version)
             }
             app.appendChild("provider") {
                 setAttribute("android:name", "arm32on64.Bootstrap")
@@ -64,7 +65,7 @@ val arm64TranslationRampageRoadPatch = patch(
             }
         }
         output("$ARM64/libarm32on64-settings.so").writeText(
-            "# app: Rampage Road\n# packer: Stylus\n# runtime: 0.9.1\n# engine: unity-mono\n# signer: none\n# reads: vulkan\n",
+            "# app: Rampage Road\n# packer: Stylus\n# runtime: $version\n# engine: unity-mono\n# signer: none\n# reads: vulkan\n",
         )
     }
 }
