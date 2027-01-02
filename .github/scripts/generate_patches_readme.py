@@ -34,6 +34,7 @@ INCLUDE_APP_ICONS = True
 #
 ICON_OVERRIDES = {
     "universal": ".github/assets/universal-icon.svg",
+    "com.linebyline.rampageroad": ".github/assets/rampage-road-icon.png",
     # "com.example.app": "https://example.com/icon.png",
 }
 

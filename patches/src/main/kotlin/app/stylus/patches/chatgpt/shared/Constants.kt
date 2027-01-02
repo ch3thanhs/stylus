@@ -15,7 +15,7 @@ object Constants {
         ),
         targets = listOf(
             AppTarget(
-                version = "1.2026.356",
+                version = "1.2026.363",
                 minSdk = 29,
             ),
         ),
