@@ -49,7 +49,7 @@
 
 ## Rampage Road (com.linebyline.rampageroad)
 
-<img src=".github/assets/blank-app-icon.svg" width="48" height="48" alt="">
+<img src=".github/assets/rampage-road-icon.png" width="48" height="48" alt="">
 
 **Supported versions:** `1.060`
 
