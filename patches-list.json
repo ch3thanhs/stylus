@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.15.0",
+  "version": "1.16.0-dev.1",
   "patches": [
     {
       "name": "Custom background music",
@@ -708,38 +708,6 @@
       "options": []
     },
     {
-      "name": "Remove 32-bit app warning",
-      "description": "Hides the 32-bit warning on ARM devices that support both 32-bit and 64-bit apps.",
-      "default": true,
-      "category": "Compatibility",
-      "compatiblePackages": [
-        {
-          "packageName": "com.linebyline.rampageroad",
-          "name": "Rampage Road",
-          "description": null,
-          "apkFileType": "APK",
-          "appIconColor": "#E87524",
-          "signatures": [
-            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
-          ],
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "1.060",
-              "versionCodes": {
-                "ARMEABI_V7A": 1060,
-                "X86": 1060
-              },
-              "isExperimental": false,
-              "minSdk": 9,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
       "name": "Remove outdated app warning",
       "description": "Hides the warning that the game was made for an older version of Android.",
       "default": true,
@@ -825,6 +793,38 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Run on 64-bit-only ARM devices",
+      "description": "Runs the game through arm32on64 on ARM64-only phones and hides the 32-bit warning on dual-ABI phones. Requires Android 7 or newer. Translation may reduce performance.",
+      "default": true,
+      "category": "Compatibility",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
               "description": null
             }
           ]

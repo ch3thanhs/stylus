@@ -10,7 +10,7 @@
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.15.0](https://github.com/ch3thanhs/stylus/releases/tag/v1.15.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**24 patches** across **6 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.16.0-dev.1](https://github.com/ch3thanhs/stylus/releases/tag/v1.16.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**24 patches** across **6 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -38,6 +38,10 @@ you can follow the [Morphe documentation](https://github.com/MorpheApp/morphe-do
 > [!NOTE]
 > **Experimental & AI-Assisted**\
 > These patches were created with AI assistance and have only been tested on my personal device. Please review the source code carefully and use them at your own risk.
+
+## Acknowledgments
+
+Thanks to [kanggu12](https://github.com/kanggu12) for creating [arm32on64](https://github.com/kanggu12/arm32on64), which lets Rampage Road run on 64-bit-only ARM phones.
 
 ## License
 
