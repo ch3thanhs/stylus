@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.14.1** (`main`) · **14 patches** across **5 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.15.0-dev.1** (`dev`) · **24 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
@@ -22,7 +22,7 @@
 
 <img src="https://publicmetadata.co.uk/com.openai.chatgpt" width="48" height="48" alt="">
 
-**Supported versions:** `1.2026.356`
+**Supported versions:** `1.2026.363`
 
 | Patch | Details |
 |---|---|
@@ -44,6 +44,27 @@
 | **Force system font** | Uses the device's system font for UI text. |
 | **Force system font (including monospace)** | Uses the device's system font for UI and monospace text. |
 | **Round splash icon** | Fixes the square GitHub splash screen icon on HyperOS/MIUI by using a self-contained circular icon. |
+
+---
+
+## Rampage Road (com.linebyline.rampageroad)
+
+<img src=".github/assets/blank-app-icon.svg" width="48" height="48" alt="">
+
+**Supported versions:** `1.060`
+
+| Patch | Details |
+|---|---|
+| **Custom background music** | Plays your MP3 on repeat using the game's volume setting.<br><sub>Options: Background music</sub> |
+| **Disable Google Play Games** | Saves progress on this device only and removes sign-in, leaderboards and achievements. |
+| **Disable internet access** | Stops the game from accessing the internet or checking your connection. |
+| **Enable back gestures** | Swipe back to close menus or pause a round. Swipe again to return to the main menu. From there, swiping back asks if you want to exit. |
+| **Free cash packs** | Makes all five cash packs free. Vehicle and upgrade prices stay the same. |
+| **Keep screen awake** | Keeps the screen on while the game is open. |
+| **Remove 32-bit app warning** | Hides the 32-bit warning on ARM devices that support both 32-bit and 64-bit apps. |
+| **Remove outdated app warning** | Hides the warning that the game was made for an older version of Android. |
+| **Remove storage permission prompt** | Stops the game from asking for storage access on Android 4.4 and newer. |
+| **Use black side bars** | Makes the bars on both sides of the game pure black on wide screens. |
 
 ---
 

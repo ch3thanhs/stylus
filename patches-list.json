@@ -1,7 +1,49 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.14.1",
+  "version": "1.15.0-dev.1",
   "patches": [
+    {
+      "name": "Custom background music",
+      "description": "Plays your MP3 on repeat using the game's volume setting.",
+      "default": false,
+      "category": "Audio",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "backgroundMusic",
+          "title": "Background music",
+          "description": "Select an MP3 file to include in the patched game.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        }
+      ]
+    },
     {
       "name": "Custom font",
       "description": "Replaces the bundled Inter UI font with your own font.",
@@ -68,7 +110,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.2026.356",
+              "version": "1.2026.363",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 29,
@@ -251,7 +293,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.2026.356",
+              "version": "1.2026.363",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 29,
@@ -390,6 +432,102 @@
       "options": []
     },
     {
+      "name": "Disable Google Play Games",
+      "description": "Saves progress on this device only and removes sign-in, leaderboards and achievements.",
+      "default": true,
+      "category": "General",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable internet access",
+      "description": "Stops the game from accessing the internet or checking your connection.",
+      "default": true,
+      "category": "Privacy",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable back gestures",
+      "description": "Swipe back to close menus or pause a round. Swipe again to return to the main menu. From there, swiping back asks if you want to exit.",
+      "default": true,
+      "category": "Navigation",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Force system font",
       "description": "Uses the device's system font for UI text. Monospace text keeps its bundled font.",
       "default": true,
@@ -506,6 +644,166 @@
       "options": []
     },
     {
+      "name": "Free cash packs",
+      "description": "Makes all five cash packs free. Vehicle and upgrade prices stay the same.",
+      "default": true,
+      "category": "General",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Keep screen awake",
+      "description": "Keeps the screen on while the game is open.",
+      "default": true,
+      "category": "Display",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove 32-bit app warning",
+      "description": "Hides the 32-bit warning on ARM devices that support both 32-bit and 64-bit apps.",
+      "default": true,
+      "category": "Compatibility",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove outdated app warning",
+      "description": "Hides the warning that the game was made for an older version of Android.",
+      "default": true,
+      "category": "Compatibility",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove storage permission prompt",
+      "description": "Stops the game from asking for storage access on Android 4.4 and newer.",
+      "default": true,
+      "category": "Privacy",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Round splash icon",
       "description": "Fixes the square GitHub splash screen icon on HyperOS/MIUI by using a self-contained circular icon.",
       "default": false,
@@ -527,6 +825,38 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Use black side bars",
+      "description": "Makes the bars on both sides of the game pure black on wide screens.",
+      "default": true,
+      "category": "Display",
+      "compatiblePackages": [
+        {
+          "packageName": "com.linebyline.rampageroad",
+          "name": "Rampage Road",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E87524",
+          "signatures": [
+            "b94a689322492570a872fb870c4fe9d02bee9974bfffa7fb18e5a9e7e6571022"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.060",
+              "versionCodes": {
+                "ARMEABI_V7A": 1060,
+                "X86": 1060
+              },
+              "isExperimental": false,
+              "minSdk": 9,
               "description": null
             }
           ]
